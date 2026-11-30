@@ -1,11 +1,8 @@
-<svg width="260" height="150" viewBox="540 65 190 125" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<svg width="260" height="150" viewBox="0 0 190 125" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Developer workspace illustration</title>
   <desc id="desc">A purple laptop with the GitHub logo, a plant and books.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="756" y2="223"><stop stop-color="#090D11"/><stop offset="1" stop-color="#05080C"/></linearGradient>
-    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".5"/></filter>
-  </defs>
-  <g filter="url(#shadow)">
+  <defs><filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".5"/></filter></defs>
+  <g filter="url(#shadow)" transform="translate(-540 -65)">
     <path d="M576 159h83l37 10-70 13-70-16 20-7Z" fill="#56279A"/><path d="m576 159 83 1 37 9-72 5-68-8 20-7Z" fill="#6D35B5"/>
     <path d="m604 92 91 1-13 69-95-2 17-68Z" fill="#3F1B79"/><path d="m610 98 77 1-11 55-80-1 14-55Z" fill="#090C12"/>
     <circle cx="641" cy="126" r="15" fill="#B985E5"/><path d="M635 135c-1.3.4-1.3-.6-1.8-.8m3.7 1.6v-3c-3.3.7-4-1.4-4-1.4-.6-1.3-1.4-1.6-1.4-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.4 3.6 1 .1-.8.4-1.4.8-1.7-2.7-.3-5.6-1.4-5.6-6 0-1.3.5-2.4 1.2-3.3-.1-.3-.5-1.6.1-3.3 0 0 1-.3 3.4 1.3a11.7 11.7 0 0 1 6.2 0c2.4-1.6 3.4-1.3 3.4-1.3.6 1.7.2 3 .1 3.3.8.9 1.2 2 1.2 3.3 0 4.6-2.8 5.7-5.6 6 .5.4.9 1.2.9 2.4v3.7" fill="#0C0C14"/>
