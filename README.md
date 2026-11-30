@@ -5,14 +5,14 @@
 <h3>
   Hi there!
   <img src="./assets/icons/wave.svg" width="22" height="22" alt="Waving hand" />
-  I'm <a href="https://github.com/MahbubaSathi">Mahbuba Sathi</a>
+  I'm <a href="https://github.com/MahbubaSathi"><img src="./assets/mahbuba-sathi.svg" height="24" alt="Mahbuba Sathi" /></a>
 </h3>
 
 A passionate learner and developer who loves to build, learn and share knowledge.
 
-<a href="https://github.com/MahbubaSathi?tab=repositories"><kbd><img src="./assets/icons/code.svg" width="14" height="14" alt="" />&nbsp; Web Development</kbd></a>&nbsp;&nbsp;
-<a href="https://github.com/MahbubaSathi?tab=repositories"><kbd><img src="./assets/icons/github.svg" width="14" height="14" alt="" />&nbsp; Open Source</kbd></a>&nbsp;&nbsp;
-<a href="https://github.com/MahbubaSathi?tab=stars"><kbd><img src="./assets/icons/book.svg" width="14" height="14" alt="" />&nbsp; Learning</kbd></a>&nbsp;&nbsp;
-<a href="https://github.com/MahbubaSathi?tab=repositories"><kbd><img src="./assets/icons/layers.svg" width="14" height="14" alt="" />&nbsp; Tech</kbd></a>
+<a href="https://github.com/MahbubaSathi?tab=repositories"><img src="./assets/badges/web-development.svg" height="28" alt="Web Development" /></a>&nbsp;
+<a href="https://github.com/MahbubaSathi?tab=repositories"><img src="./assets/badges/open-source.svg" height="28" alt="Open Source" /></a>&nbsp;
+<a href="https://github.com/MahbubaSathi?tab=stars"><img src="./assets/badges/learning.svg" height="28" alt="Learning" /></a>&nbsp;
+<a href="https://github.com/MahbubaSathi?tab=repositories"><img src="./assets/badges/tech.svg" height="28" alt="Tech" /></a>
 
 <br clear="both" />
