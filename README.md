@@ -41,11 +41,3 @@ I'm a developer and lifelong learner from **Bangladesh**, focused on creating th
 <p align="center">
   <a href="https://github.com/MahbubaSathi?tab=repositories"><img src="./assets/explore-projects-cta.svg" width="360" alt="Explore Mahbuba Sathi's projects" /></a>
 </p>
-
-### Connect With Me
-
-<p align="center">
-  <a href="https://github.com/MahbubaSathi"><img src="./assets/badges/connect-github.svg" height="32" alt="GitHub profile" /></a>&nbsp;
-  <a href="https://github.com/MahbubaSathi?tab=repositories"><img src="./assets/badges/connect-projects.svg" height="32" alt="Explore projects" /></a>&nbsp;
-  <a href="https://github.com/MahbubaSathi?tab=stars"><img src="./assets/badges/connect-stars.svg" height="32" alt="Learning through GitHub stars" /></a>
-</p>
