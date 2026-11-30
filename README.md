@@ -2,13 +2,17 @@
   <img align="right" src="./assets/developer-workspace-v3.svg" alt="Purple laptop with GitHub logo, plant and books" width="280" />
 </a>
 
-### Hi there! 👋 I'm [Mahbuba Sathi](https://github.com/MahbubaSathi)
+<h3>
+  Hi there!
+  <img src="./assets/icons/wave.svg" width="22" height="22" alt="Waving hand" />
+  I'm <a href="https://github.com/MahbubaSathi">Mahbuba Sathi</a>
+</h3>
 
 A passionate learner and developer who loves to build, learn and share knowledge.
 
-[<kbd>＜/＞&nbsp; Web Development</kbd>](https://github.com/MahbubaSathi?tab=repositories)&nbsp;&nbsp;
-[<kbd>◉&nbsp; Open Source</kbd>](https://github.com/MahbubaSathi?tab=repositories)&nbsp;&nbsp;
-[<kbd>▣&nbsp; Learning</kbd>](https://github.com/MahbubaSathi?tab=stars)&nbsp;&nbsp;
-[<kbd>▱&nbsp; Tech</kbd>](https://github.com/MahbubaSathi?tab=repositories)
+<a href="https://github.com/MahbubaSathi?tab=repositories"><kbd><img src="./assets/icons/code.svg" width="14" height="14" alt="" />&nbsp; Web Development</kbd></a>&nbsp;&nbsp;
+<a href="https://github.com/MahbubaSathi?tab=repositories"><kbd><img src="./assets/icons/github.svg" width="14" height="14" alt="" />&nbsp; Open Source</kbd></a>&nbsp;&nbsp;
+<a href="https://github.com/MahbubaSathi?tab=stars"><kbd><img src="./assets/icons/book.svg" width="14" height="14" alt="" />&nbsp; Learning</kbd></a>&nbsp;&nbsp;
+<a href="https://github.com/MahbubaSathi?tab=repositories"><kbd><img src="./assets/icons/layers.svg" width="14" height="14" alt="" />&nbsp; Tech</kbd></a>
 
 <br clear="both" />
