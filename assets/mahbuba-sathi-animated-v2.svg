@@ -1,0 +1,5 @@
+<svg width="174" height="24" viewBox="0 0 174 24" xmlns="http://www.w3.org/2000/svg">
+  <text x="0" y="20" fill="#A45CE5" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">Mahbuba Sathi
+    <animate attributeName="fill" values="#A45CE5;#C47BFF;#A45CE5" dur="3.2s" repeatCount="indefinite"/>
+  </text>
+</svg>

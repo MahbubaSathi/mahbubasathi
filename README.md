@@ -4,7 +4,7 @@
 
 <br />
 
-<h3>Hi there! <img align="middle" src="./assets/icons/wave-animated.svg" width="18" height="18" alt="Waving hand" /> I'm&nbsp;<a href="https://github.com/MahbubaSathi"><img align="middle" src="./assets/mahbuba-sathi-animated.svg" height="20" alt="Mahbuba Sathi" /></a></h3>
+<h3>Hi there! <img align="middle" src="./assets/icons/wave-animated.svg" width="18" height="18" alt="Waving hand" /> I'm&nbsp;<a href="https://github.com/MahbubaSathi"><img align="middle" src="./assets/mahbuba-sathi-animated-v2.svg" height="23" alt="Mahbuba Sathi" /></a></h3>
 
 A passionate learner and developer who loves to build, learn and share knowledge.
 
@@ -18,7 +18,10 @@ A passionate learner and developer who loves to build, learn and share knowledge
 <br clear="right" />
 
 <div align="center">
-  <img src="./assets/profile-highlights.svg" width="720" alt="Bangladesh based web developer, open-source enthusiast and lifelong learner" />
+  <img src="./assets/highlights/bangladesh.svg" width="160" alt="Based in Bangladesh" />&nbsp;&nbsp;
+  <img src="./assets/highlights/web.svg" width="160" alt="Web Development" />&nbsp;&nbsp;
+  <img src="./assets/highlights/open-source.svg" width="160" alt="Open Source Collaboration" />&nbsp;&nbsp;
+  <img src="./assets/highlights/learning.svg" width="160" alt="Always Learning" />
 </div>
 
 ### About Me
