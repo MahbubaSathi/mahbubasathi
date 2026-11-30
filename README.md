@@ -1,14 +1,18 @@
 <a href="https://github.com/MahbubaSathi?tab=repositories">
-  <img align="right" src="./assets/developer-workspace-v3.svg" alt="Purple laptop with GitHub logo, plant and books" width="280" />
+  <img align="right" src="./assets/developer-workspace-animated.svg" alt="Animated purple laptop with GitHub logo, plant and books" width="300" />
 </a>
+
+<br />
 
 <h3>
   Hi there!
-  <img src="./assets/icons/wave.svg" width="22" height="22" alt="Waving hand" />
-  I'm <a href="https://github.com/MahbubaSathi"><img src="./assets/mahbuba-sathi.svg" height="24" alt="Mahbuba Sathi" /></a>
+  <img src="./assets/icons/wave-animated.svg" width="22" height="22" alt="Waving hand" />
+  I'm <a href="https://github.com/MahbubaSathi"><img src="./assets/mahbuba-sathi-animated.svg" height="24" alt="Mahbuba Sathi" /></a>
 </h3>
 
 A passionate learner and developer who loves to build, learn and share knowledge.
+
+<br />
 
 <a href="https://github.com/MahbubaSathi?tab=repositories"><img src="./assets/badges/web-development.svg" height="28" alt="Web Development" /></a>&nbsp;
 <a href="https://github.com/MahbubaSathi?tab=repositories"><img src="./assets/badges/open-source.svg" height="28" alt="Open Source" /></a>&nbsp;

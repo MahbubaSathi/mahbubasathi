@@ -14,6 +14,7 @@
   </defs>
 
   <g filter="url(#soft-shadow)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4s" repeatCount="indefinite"/>
     <!-- plant -->
     <path d="M58 107c1-30 3-50 8-70" stroke="#512482" stroke-width="3" stroke-linecap="round"/>
     <path d="M63 62C43 55 35 38 38 25c18 6 28 18 25 37Z" fill="#3C176B"/>
@@ -27,7 +28,9 @@
     <!-- laptop screen -->
     <path d="M98 35h126c7 0 11 5 10 12l-15 86H80l14-90c1-5 2-8 4-8Z" fill="url(#screen-frame)"/>
     <path d="M104 45h117l-13 76H91l13-76Z" fill="#090B12"/>
-    <circle cx="162" cy="82" r="25" fill="#C488F0"/>
+    <circle cx="162" cy="82" r="25" fill="#C488F0">
+      <animate attributeName="fill" values="#C488F0;#E0ACFF;#C488F0" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
     <!-- GitHub mark -->
     <path d="M162 61c-11.8 0-21.3 9.5-21.3 21.3 0 9.4 6.1 17.4 14.6 20.2 1.1.2 1.5-.5 1.5-1v-4.1c-5.9 1.3-7.2-2.5-7.2-2.5-1-2.5-2.4-3.1-2.4-3.1-2-.1-.1-1.9-.1-1.9 2.1.2 3.3 2.2 3.3 2.2 1.9 3.3 5 2.3 6.3 1.8.2-1.4.7-2.3 1.3-2.9-4.7-.5-9.7-2.4-9.7-10.5 0-2.3.8-4.2 2.2-5.7-.2-.5-1-2.7.2-5.6 0 0 1.8-.6 5.9 2.2a20.4 20.4 0 0 1 10.7 0c4.1-2.8 5.9-2.2 5.9-2.2 1.2 2.9.4 5.1.2 5.6 1.4 1.5 2.2 3.4 2.2 5.7 0 8.2-5 10-9.7 10.5.8.7 1.4 2 1.4 3.9v7.5c0 .6.4 1.2 1.5 1 8.5-2.8 14.6-10.8 14.6-20.2C183.3 70.5 173.8 61 162 61Z" fill="#0B0A12"/>
 
