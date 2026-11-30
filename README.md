@@ -1,5 +1,5 @@
 <a href="https://github.com/MahbubaSathi?tab=repositories">
-  <img align="right" src="./readmd/developer-artwork-v2.svg" alt="Laptop, GitHub logo, plant and books" width="260" />
+  <img align="right" src="./readmd/developer-workspace-v3.svg" alt="Purple laptop with GitHub logo, plant and books" width="280" />
 </a>
 
 <sub><strong>MahbubaSathi</strong> / README.md</sub>

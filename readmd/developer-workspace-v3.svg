@@ -1,0 +1,53 @@
+<svg width="320" height="180" viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Developer workspace</title>
+  <desc id="desc">Purple plant, laptop displaying the GitHub logo, and two books.</desc>
+  <defs>
+    <linearGradient id="screen-frame" x1="96" y1="34" x2="224" y2="137" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#56249A"/><stop offset="1" stop-color="#30105F"/>
+    </linearGradient>
+    <linearGradient id="keyboard" x1="62" y1="132" x2="238" y2="162" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7037B7"/><stop offset="1" stop-color="#3B176D"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-20%" y="-30%" width="150%" height="180%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#000" flood-opacity=".45"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#soft-shadow)">
+    <!-- plant -->
+    <path d="M58 107c1-30 3-50 8-70" stroke="#512482" stroke-width="3" stroke-linecap="round"/>
+    <path d="M63 62C43 55 35 38 38 25c18 6 28 18 25 37Z" fill="#3C176B"/>
+    <path d="M65 57c-2-23 8-39 20-46 6 20-2 36-20 46Z" fill="#4B1F7F"/>
+    <path d="M58 79C39 76 27 64 25 50c18 2 30 12 33 29Z" fill="#51238A"/>
+    <path d="M66 78c4-19 16-29 29-32-1 17-11 28-29 32Z" fill="#3D1769"/>
+    <ellipse cx="61" cy="108" rx="24" ry="7" fill="#6730A8"/>
+    <path d="M40 108h42l-5 34H46l-6-34Z" fill="#512183"/>
+    <path d="M47 138h29l-3 6H50l-3-6Z" fill="#3B1765"/>
+
+    <!-- laptop screen -->
+    <path d="M98 35h126c7 0 11 5 10 12l-15 86H80l14-90c1-5 2-8 4-8Z" fill="url(#screen-frame)"/>
+    <path d="M104 45h117l-13 76H91l13-76Z" fill="#090B12"/>
+    <circle cx="162" cy="82" r="25" fill="#C488F0"/>
+    <!-- GitHub mark -->
+    <path d="M162 61c-11.8 0-21.3 9.5-21.3 21.3 0 9.4 6.1 17.4 14.6 20.2 1.1.2 1.5-.5 1.5-1v-4.1c-5.9 1.3-7.2-2.5-7.2-2.5-1-2.5-2.4-3.1-2.4-3.1-2-.1-.1-1.9-.1-1.9 2.1.2 3.3 2.2 3.3 2.2 1.9 3.3 5 2.3 6.3 1.8.2-1.4.7-2.3 1.3-2.9-4.7-.5-9.7-2.4-9.7-10.5 0-2.3.8-4.2 2.2-5.7-.2-.5-1-2.7.2-5.6 0 0 1.8-.6 5.9 2.2a20.4 20.4 0 0 1 10.7 0c4.1-2.8 5.9-2.2 5.9-2.2 1.2 2.9.4 5.1.2 5.6 1.4 1.5 2.2 3.4 2.2 5.7 0 8.2-5 10-9.7 10.5.8.7 1.4 2 1.4 3.9v7.5c0 .6.4 1.2 1.5 1 8.5-2.8 14.6-10.8 14.6-20.2C183.3 70.5 173.8 61 162 61Z" fill="#0B0A12"/>
+
+    <!-- laptop base and keyboard -->
+    <path d="M79 128h141l47 20-141 22-79-20 32-22Z" fill="url(#keyboard)"/>
+    <path d="m79 128 141 1 34 15-129 15-66-14 20-17Z" fill="#4A1D83"/>
+    <path d="M99 133h102l25 10-104 11-48-10 25-11Z" fill="#25103E"/>
+    <g stroke="#56268C" stroke-width="2" opacity=".8">
+      <path d="m96 139 101-1M88 144l122-1M105 133l-4 15M120 132l-3 18M136 131l-2 19M153 131v18M170 131l2 16M186 132l4 13"/>
+    </g>
+    <path d="m47 150 79 20 141-22-2 7-137 22-81-21v-6Z" fill="#33115F"/>
+    <path d="m123 153 35-4 17 5-36 5-16-6Z" fill="#773CB7"/>
+
+    <!-- books -->
+    <path d="M231 123h62l13 8-62 14-19-8 6-14Z" fill="#A65CE0"/>
+    <path d="M226 137h68v15h-68v-15Z" fill="#5C258D"/>
+    <path d="m226 137 68 2 12-8-62 14-18-8Z" fill="#7D39B5"/>
+    <path d="M238 150h59l11 7-58 13-20-7 8-13Z" fill="#BE7AEB"/>
+    <path d="M231 162h68v11h-68v-11Z" fill="#7137A2"/>
+    <path d="m231 162 68 2 9-7-58 13-19-8Z" fill="#8E4ABD"/>
+    <path d="M246 145v-7M250 170v-7" stroke="#DDB4F5" stroke-width="2"/>
+  </g>
+</svg>
