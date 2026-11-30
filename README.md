@@ -4,11 +4,7 @@
 
 <br />
 
-<h3>
-  Hi there!
-  <img src="./assets/icons/wave-animated.svg" width="22" height="22" alt="Waving hand" />
-  I'm <a href="https://github.com/MahbubaSathi"><img src="./assets/mahbuba-sathi-animated.svg" height="24" alt="Mahbuba Sathi" /></a>
-</h3>
+<h3>Hi there! <img align="middle" src="./assets/icons/wave-animated.svg" width="20" height="20" alt="Waving hand" /> I'm <a href="https://github.com/MahbubaSathi"><img align="middle" src="./assets/mahbuba-sathi-animated.svg" height="22" alt="Mahbuba Sathi" /></a></h3>
 
 A passionate learner and developer who loves to build, learn and share knowledge.
 
