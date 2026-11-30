@@ -15,23 +15,34 @@ A passionate learner and developer who loves to build, learn and share knowledge
 <a href="https://github.com/MahbubaSathi?tab=stars"><img src="./assets/badges/learning.svg" height="28" alt="Learning" /></a>&nbsp;
 <a href="https://github.com/MahbubaSathi?tab=repositories"><img src="./assets/badges/tech.svg" height="28" alt="Tech" /></a>
 
-<br /><br /><br />
+<br clear="right" />
+
+<div align="center">
+  <img src="./assets/profile-highlights.svg" width="720" alt="Bangladesh based web developer, open-source enthusiast and lifelong learner" />
+</div>
 
 ### About Me
 
-- Based in **Bangladesh**
-- Passionate about **web development** and **open-source software**
-- Always exploring new technologies and improving my development skills
-- I enjoy building useful projects and sharing what I learn
+I'm a developer and lifelong learner from **Bangladesh**, focused on creating thoughtful web experiences. I enjoy turning ideas into useful projects, exploring open-source software and continuously improving the way I build for the web.
 
-### Current Focus
+### What I'm Focused On
 
-- Building modern and accessible web experiences
-- Learning through practical projects and open-source collaboration
-- Writing clean, maintainable and user-friendly code
+<p align="center">
+  <img src="./assets/badges/focus-web.svg" height="32" alt="Modern Web Experiences" />&nbsp;
+  <img src="./assets/badges/focus-accessible.svg" height="32" alt="Accessible Interfaces" />&nbsp;
+  <img src="./assets/badges/focus-clean.svg" height="32" alt="Clean Maintainable Code" />
+</p>
+
+### Explore My Work
+
+<p align="center">
+  <a href="https://github.com/MahbubaSathi?tab=repositories"><img src="./assets/explore-projects-cta.svg" width="360" alt="Explore Mahbuba Sathi's projects" /></a>
+</p>
 
 ### Connect With Me
 
-<a href="https://github.com/MahbubaSathi"><img src="./assets/badges/connect-github.svg" height="30" alt="GitHub profile" /></a>&nbsp;
-<a href="https://github.com/MahbubaSathi?tab=repositories"><img src="./assets/badges/connect-projects.svg" height="30" alt="Explore projects" /></a>&nbsp;
-<a href="https://github.com/MahbubaSathi?tab=stars"><img src="./assets/badges/connect-stars.svg" height="30" alt="Learning through GitHub stars" /></a>
+<p align="center">
+  <a href="https://github.com/MahbubaSathi"><img src="./assets/badges/connect-github.svg" height="32" alt="GitHub profile" /></a>&nbsp;
+  <a href="https://github.com/MahbubaSathi?tab=repositories"><img src="./assets/badges/connect-projects.svg" height="32" alt="Explore projects" /></a>&nbsp;
+  <a href="https://github.com/MahbubaSathi?tab=stars"><img src="./assets/badges/connect-stars.svg" height="32" alt="Learning through GitHub stars" /></a>
+</p>
